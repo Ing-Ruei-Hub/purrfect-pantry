@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450">
+  <rect width="600" height="450" rx="24" fill="#f6e3cc"/>
+  <circle cx="500" cy="85" r="40" fill="#f2c063"/>
+  <rect y="320" width="600" height="130" fill="#c98b5a"/>
+  <path d="M400 330 C 480 330, 500 240, 440 205" stroke="#b5683a" stroke-width="22" fill="none" stroke-linecap="round"/>
+  <ellipse cx="320" cy="270" rx="95" ry="80" fill="#e08a4f"/>
+  <ellipse cx="320" cy="290" rx="50" ry="48" fill="#fbe0c4"/>
+  <polygon points="250,140 262,65 305,115" fill="#e08a4f"/>
+  <polygon points="390,140 378,65 335,115" fill="#e08a4f"/>
+  <polygon points="262,128 267,88 292,118" fill="#f4a9b4"/>
+  <polygon points="378,128 373,88 348,118" fill="#f4a9b4"/>
+  <circle cx="320" cy="170" r="68" fill="#e08a4f"/>
+  <path d="M288 165 q12 -12 24 0 M328 165 q12 -12 24 0" stroke="#3a2a22" stroke-width="6" fill="none" stroke-linecap="round"/>
+  <polygon points="313,185 327,185 320,194" fill="#d24f6c"/>
+  <path d="M320 194 q-8 10 -16 3 M320 194 q8 10 16 3" stroke="#3a2a22" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <ellipse cx="290" cy="345" rx="26" ry="14" fill="#fbe0c4"/>
+  <ellipse cx="350" cy="345" rx="26" ry="14" fill="#fbe0c4"/>
+  <ellipse cx="150" cy="350" rx="80" ry="18" fill="#ffffff"/>
+  <circle cx="120" cy="330" r="22" fill="#9c5a2e"/>
+  <circle cx="165" cy="325" r="22" fill="#b5703d"/>
+  <circle cx="145" cy="305" r="22" fill="#9c5a2e"/>
+  <circle cx="113" cy="326" r="3" fill="#5a3218"/>
+  <circle cx="170" cy="320" r="3" fill="#5a3218"/>
+  <circle cx="150" cy="300" r="3" fill="#5a3218"/>
+</svg>

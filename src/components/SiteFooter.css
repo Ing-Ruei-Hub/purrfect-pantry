@@ -1,0 +1,37 @@
+.site-footer {
+  padding: 2rem 1rem 1.5rem;
+  color: #fdf8f2;
+  background-color: #4a2a18;
+}
+
+.site-footer__inner {
+  display: grid;
+  gap: 1.5rem;
+  max-width: 64rem;
+  margin: 0 auto;
+}
+
+.site-footer__title {
+  margin: 0 0 0.5rem;
+  font-size: 1.125rem;
+}
+
+.site-footer__address,
+.site-footer__text {
+  margin: 0;
+  font-style: normal;
+}
+
+.site-footer__copy {
+  max-width: 64rem;
+  margin: 1.5rem auto 0;
+  padding-top: 1rem;
+  border-top: 1px solid #7a5440;
+  font-size: 0.875rem;
+}
+
+@media (min-width: 40rem) {
+  .site-footer__inner {
+    grid-template-columns: 1fr 1fr;
+  }
+}

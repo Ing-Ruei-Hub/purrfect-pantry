@@ -1,0 +1,41 @@
+.order-history {
+  padding: 1.5rem;
+  border-radius: 0.75rem;
+  background-color: #f6e9dc;
+}
+
+.order-history__title {
+  margin: 0 0 1rem;
+  font-size: 1.25rem;
+}
+
+.order-history__empty {
+  margin: 0;
+  color: #5c4f47;
+}
+
+.order-history__table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #ffffff;
+}
+
+.order-history__heading,
+.order-history__cell {
+  padding: 0.5rem 0.75rem;
+  text-align: left;
+}
+
+.order-history__heading {
+  color: #ffffff;
+  background-color: #8a4a24;
+}
+
+tbody .order-history__row:nth-child(even) {
+  background-color: #fbf3ea;
+}
+
+.order-history__note {
+  font-size: 0.875rem;
+  color: #5c4f47;
+}

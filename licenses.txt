@@ -1,0 +1,14 @@
+Image licenses for Purrfect Pantry
+==================================
+
+src/assets/hero.svg
+  Origin: Original illustration, hand-written as SVG code for this project.
+  Permission: Personal image. I created it myself, so I own it.
+
+public/favicon.svg
+  Origin: Original paw-print icon, hand-written as SVG code for this project.
+  Permission: Personal image. I created it myself, so I own it.
+
+Both images are SVG (vector) files, so no file resizing is needed.
+The menu (☰), close (×), and accordion (+ and −) icons are text characters
+rendered by the system font, not image files.

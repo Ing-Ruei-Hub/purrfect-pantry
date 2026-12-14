@@ -1,0 +1,9 @@
+.faq-list {
+  display: grid;
+  gap: 0.75rem;
+  max-width: 45rem;
+}
+
+.faq-page__more {
+  margin: 2rem 0 0;
+}

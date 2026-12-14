@@ -1,0 +1,11 @@
+.order-page__layout {
+  display: grid;
+  gap: 2rem;
+}
+
+@media (min-width: 56rem) {
+  .order-page__layout {
+    grid-template-columns: 3fr 2fr;
+    align-items: start;
+  }
+}

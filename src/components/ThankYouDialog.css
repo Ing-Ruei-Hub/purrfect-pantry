@@ -1,0 +1,56 @@
+.thank-you-dialog {
+  width: calc(100% - 2rem);
+  max-width: 28rem;
+  padding: 2rem;
+  border: none;
+  border-radius: 0.75rem;
+  color: #2e241f;
+}
+
+.thank-you-dialog::backdrop {
+  background-color: rgba(46, 36, 31, 0.6);
+}
+
+.thank-you-dialog__close-icon {
+  position: absolute;
+  top: 0.75rem;
+  right: 0.75rem;
+  width: 2.5rem;
+  height: 2.5rem;
+  border: none;
+  border-radius: 50%;
+  font-size: 1.75rem;
+  line-height: 1;
+  color: #2e241f;
+  background-color: transparent;
+  cursor: pointer;
+}
+
+.thank-you-dialog__close-icon:hover {
+  background-color: #f6e9dc;
+}
+
+.thank-you-dialog__title {
+  margin: 0 2.5rem 1rem 0;
+  font-size: 1.5rem;
+}
+
+.thank-you-dialog__text {
+  margin: 0 0 1.5rem;
+}
+
+.thank-you-dialog__button {
+  padding: 0.625rem 1.5rem;
+  border: 2px solid #8a4a24;
+  border-radius: 0.5rem;
+  font: inherit;
+  font-weight: bold;
+  color: #8a4a24;
+  background-color: #ffffff;
+  cursor: pointer;
+}
+
+.thank-you-dialog__button:hover {
+  color: #ffffff;
+  background-color: #8a4a24;
+}

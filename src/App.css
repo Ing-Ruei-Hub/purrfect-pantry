@@ -1,0 +1,57 @@
+.app {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.app__main {
+  flex: 1;
+  width: 100%;
+  max-width: 64rem;
+  margin: 0 auto;
+  padding: 2rem 1rem 3rem;
+}
+
+/* main is focused by the skip link but is not interactive, so it needs no ring */
+.app__main:focus {
+  outline: none;
+}
+
+.page-title {
+  margin: 0 0 0.5rem;
+  font-size: 2.25rem;
+  line-height: 1.2;
+}
+
+.page-intro {
+  margin: 0 0 2rem;
+  font-size: 1.125rem;
+  color: #5c4f47;
+}
+
+/* Only one call to action is shown per page */
+.call-to-action {
+  display: inline-block;
+  padding: 0.75rem 1.5rem;
+  border: none;
+  border-radius: 0.5rem;
+  font: inherit;
+  font-weight: bold;
+  color: #ffffff;
+  text-decoration: none;
+  background-color: #b23c17;
+  cursor: pointer;
+}
+
+.call-to-action:hover {
+  background-color: #8f2e10;
+}
+
+.text-link {
+  font-weight: bold;
+  color: #8a4a24;
+}
+
+.text-link:hover {
+  color: #5a2f15;
+}

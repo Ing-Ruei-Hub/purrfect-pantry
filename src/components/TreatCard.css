@@ -1,0 +1,35 @@
+.treat-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding: 1.25rem;
+  border: 1px solid #e8dccf;
+  border-radius: 0.75rem;
+  background-color: #ffffff;
+}
+
+.treat-card__category {
+  margin: 0;
+  font-size: 0.75rem;
+  font-weight: bold;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: #8a4a24;
+}
+
+.treat-card__name {
+  margin: 0.25rem 0 0.5rem;
+  font-size: 1.25rem;
+}
+
+.treat-card__description {
+  flex: 1;
+  margin: 0 0 1rem;
+  color: #5c4f47;
+}
+
+.treat-card__price {
+  margin: 0;
+  font-size: 1.125rem;
+  font-weight: bold;
+}
