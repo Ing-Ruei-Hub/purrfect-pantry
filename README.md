@@ -3,6 +3,8 @@
 Purrfect Pantry is a small bakery in Somerville, MA that makes handmade cat treats.
 This React SPA lets visitors browse the treats, read the FAQ, and place a pickup order.
 
+**Live site:** https://Ing-Ruei-Hub.github.io/purrfect-pantry/
+
 ## Pages (hash-based routing)
 
 | Hash | Page |
